@@ -1,0 +1,12 @@
+
+.idea/
+
+*.o
+
+test_bmplib
+
+main
+
+main_tensor
+
+output_results/
